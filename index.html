@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>RehanAhmed Nadaf · Digital Portfolio</title>
+    <!-- Google Fonts + Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="navbar">
+        <div class="logo">✦ REHANAHMED · PORTFOLIO</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Arsenal</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certificates</a>
+        </div>
+    </div>
+
+    <!-- Hero section with photo -->
+    <section id="home" class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1>RehanAhmed Dawalsab Nadaf</h1>
+                <div class="hero-tagline">Student · Aspiring Developer · Creative Designer · Video Editor</div>
+                <div class="badge-group">
+                    <span class="badge"><i class="fas fa-laptop-code"></i> CSE Student</span>
+                    <span class="badge"><i class="fas fa-pen-fancy"></i> Design Thinker</span>
+                    <span class="badge"><i class="fas fa-film"></i> Video Editing</span>
+                    <span class="badge"><i class="fas fa-robot"></i> AI Enthusiast</span>
+                </div>
+                <p style="max-width: 550px; margin: 1.2rem 0; color: #cbd5e6;">Computer Science undergraduate passionate about technology, design, and digital creativity. Building projects, exploring AI, and crafting visual stories.</p>
+                <div class="scroll-hint">
+                    <i class="fas fa-mouse"></i> Scroll to explore <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+            <div>
+                <img id="profileImage" class="profile-photo" src="assets/photos/profile.jpeg" alt="RehanAhmed Nadaf" onerror="this.style.display='none'; document.getElementById('photoPlaceholder').style.display='flex';">
+                <div id="photoPlaceholder" class="photo-placeholder" style="display: none;">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me section -->
+    <section id="about">
+        <div class="section-title">About Me · Blending tech & creativity</div>
+        <div class="about-grid">
+            <div class="glass-card">
+                <p style="margin-bottom: 1rem;">I am RehanAhmed Dawalsab Nadaf, a passionate first-year B.Tech CSE student at <strong>MIT Vishwaprayag University, Solapur</strong>. I enjoy learning about programming, creative digital tools, and combining technical knowledge to build meaningful digital products.</p>
+                <p>Beyond academics, I explore video editing, photography, and UI design. My goal is to evolve as a creative technologist and build innovative solutions that impact real lives.</p>
+            </div>
+            <div class="glass-card">
+                <ul class="info-list">
+                    <li><i class="fas fa-university"></i> <strong>Education:</strong> B.Tech CSE · First Year · MIT Vishwaprayag University</li>
+                    <li><i class="fas fa-heart"></i> <strong>Interests:</strong> Video editing, Photography, AI tools, Creative Design, Web Development</li>
+                    <li><i class="fas fa-chart-line"></i> <strong>Career Goals:</strong> Full-stack development, creative technology, AI integration, entrepreneurship</li>
+                    <li><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Solapur, Maharashtra, India</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical & Creative Arsenal -->
+    <section id="skills">
+        <div class="section-title">⚙️ Technical & Creative Arsenal</div>
+        <div class="skills-grid" id="skillsContainer"></div>
+    </section>
+
+    <!-- Key Achievements -->
+    <section id="achievements">
+        <div class="section-title">🏆 Key Achievements</div>
+        <div class="achievement-cards" id="achievementsList"></div>
+    </section>
+
+    <!-- Certifications with PDF links -->
+    <section id="certifications">
+        <div class="section-title">📜 Certifications & Credentials</div>
+        <div class="cert-list" id="certsList"></div>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem; color: #96a5d4;"><i class="fas fa-info-circle"></i> Click on any certificate to view PDF</p>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects">
+        <div class="section-title">📁 Featured Projects</div>
+        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="github-note">
+            <i class="fab fa-github"></i> Project PPTs and demos available on my GitHub repositories.
+        </div>
+    </section>
+
+    <footer>
+        <p>✦ RehanAhmed Dawalsab Nadaf · Digital Portfolio ✦<br>Let's connect and build something amazing.</p>
+        <p style="margin-top: 1rem;">
+            <i class="fas fa-envelope"></i> nadafrehanahmed07@gmail.com &nbsp;&nbsp;|&nbsp;&nbsp;
+            <i class="fab fa-github"></i> github.com/rehanahmed
+        </p>
+    </footer>
+</div>
+
+<!-- PDF Modal -->
+<div id="pdfModal" class="modal">
+    <div class="close-modal" onclick="closePDFModal()">✕</div>
+    <div class="modal-content">
+        <iframe id="pdfFrame" src=""></iframe>
+    </div>
+</div>
+
+<!-- Custom JavaScript -->
+<script src="js/script.js"></script>
+</body>
+</html>
